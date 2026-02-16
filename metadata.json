@@ -1,0 +1,7 @@
+{
+  "name": "Trewors AI - Dein intelligenter Lernbegleiter",
+  "description": "Ein moderner, KI-gestützter Arbeitsbereich für Schüler. Mit Trewors AI hast du einen Tutor, Notizmanager und Aufgabenplaner in einem – jetzt mit Google-Login und Dark Mode.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
